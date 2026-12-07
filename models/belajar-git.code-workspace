@@ -1,0 +1,32 @@
+{
+	"folders": [
+		{
+			"path": "../../Users/Fian Mackfia E/belajar-git"
+		},
+		{
+			"path": "../../pelanggaran_siswa"
+		},
+		{
+			"path": "../../xampp/htdocs/Toko_online"
+		},
+		{
+			"path": "../../xampp/htdocs/perpustakaan"
+		},
+		{
+			"path": "../../xampp/htdocs/php"
+		},
+		{
+			"path": "../../xampp/htdocs/Materi1"
+		},
+		{
+			"path": "../../xampp/htdocs/html"
+		},
+		{
+			"path": "../../xampp/htdocs/login"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
